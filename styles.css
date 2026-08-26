@@ -812,7 +812,8 @@ h1 em, h2 em {
 .footer-logo .brand-logo { width: 196px; height: 72px; }
 .footer-brand > p { margin: 25px 0; color: rgba(255,255,255,.56); font-size: .78rem; }
 .social-links { display: flex; gap: 9px; }
-.social-links a { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; font-size: .72rem; font-weight: 700; }
+.social-links a { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; font-size: 0; font-weight: 700; }
+.social-links img { display: block; width: 16px; height: 16px; filter: brightness(0) invert(1); }
 .social-links a:hover { background: var(--green-bright); border-color: var(--green-bright); }
 .site-footer h2 { margin: 0 0 24px; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; }
 .footer-contact ul { margin: 0; padding: 0; list-style: none; }
