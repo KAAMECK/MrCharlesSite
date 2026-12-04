@@ -241,7 +241,7 @@ yebelaRegistrationForm?.addEventListener('submit', (event) => {
   const message = [
     'Bonjour Usemi Vizuri Consulting,',
     '',
-    'Je souhaite réserver ma place pour YEBELA, les 18 et 19 décembre 2026.',
+    'Je souhaite réserver ma place pour YEBELA, le 19 décembre 2026 à l’auditorium Campus de Silikin Village.',
     'Nom complet : ' + nom,
     'Adresse e-mail : ' + email
   ].join('\n');
